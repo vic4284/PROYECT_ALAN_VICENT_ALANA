@@ -1,0 +1,102 @@
+/* Caja interior del detalle */
+.detalle{
+  padding: 18px;
+  border-radius: 16px;
+  position: relative;
+  animation: detalleIn .25s ease;
+}
+
+@keyframes detalleIn{
+  from{ opacity: 0; transform: translateY(10px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+
+/* Header del detalle */
+.detalle-header{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.detalle-titulo{
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.15;
+  color: rgba(234,240,255,.97);
+}
+
+.detalle-body{
+  margin-top: 10px;
+  color: rgba(234,240,255,.85);
+  line-height: 1.55;
+}
+
+.detalle-meta{
+  margin-top: 12px;
+  color: rgba(234,240,255,.75);
+  font-weight: 600;
+}
+
+/* Botón cerrar tipo chip */
+.detalle-cerrar{
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(0,0,0,.22);
+  color: rgba(234,240,255,.92);
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 800;
+  letter-spacing: .2px;
+  transition: transform .15s ease, background .15s ease;
+}
+.detalle-cerrar:hover{
+  background: rgba(255,255,255,.08);
+  transform: translateY(-1px);
+}
+
+/* Separador */
+.detalle-sep{
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,.14);
+  margin: 14px 0;
+}
+
+/* Comentarios */
+.comentarios-titulo{
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: rgba(234,240,255,.95);
+}
+
+.comentario{
+  border: 1px solid rgba(34,197,94,.45);
+  background: rgba(0,0,0,.18);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  transition: transform .15s ease, background .15s ease;
+}
+
+.comentario:hover{
+  background: rgba(255,255,255,.06);
+  transform: translateY(-1px);
+}
+
+.comentario-nombre{
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  color: rgba(234,240,255,.96);
+}
+
+.comentario-texto{
+  margin: 0 0 8px 0;
+  color: rgba(234,240,255,.85);
+}
+
+.comentario-mail{
+  font-size: 13px;
+  color: rgba(234,240,255,.70);
+}

@@ -1,0 +1,70 @@
+.tabla{
+  width: 100%;
+  border-collapse: collapse;   /* IMPORTANTE para líneas */
+  margin-top: 15px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(0,0,0,.25);
+}
+
+/* Encabezado */
+.tabla thead th{
+  padding: 12px 10px;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: .6px;
+  background: rgba(0,0,0,.35);
+  color: rgba(234,240,255,.95);
+  border: 1px solid rgba(255,255,255,.25); /* líneas verticales */
+}
+
+/* Celdas */
+.tabla tbody td{
+  padding: 12px 10px;
+  color: rgba(234,240,255,.92);
+  border: 1px solid rgba(255,255,255,.15); /* líneas horizontales y verticales */
+}
+
+/* Hover suave */
+.tabla tbody tr{
+  transition: background .15s ease;
+}
+.tabla tbody tr:hover{
+  background: rgba(255,255,255,.08);
+}
+
+/* Primera columna ID más fuerte */
+.tabla tbody td:first-child{
+  font-weight: 700;
+}
+
+/* Botón detalle */
+.btn-detalle{
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  color: #0b1020;
+  background: linear-gradient(90deg, #7c3aed, #22c55e);
+  box-shadow: 0 8px 18px rgba(0,0,0,.30);
+  transition: transform .15s ease, filter .15s ease;
+}
+.btn-detalle:hover{
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+
+
+
+
+
+.resaltado{
+  background: #ffe66d;
+  color: #111;
+  padding: 0 3px;
+  border-radius: 4px;
+}

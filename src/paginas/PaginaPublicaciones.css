@@ -1,0 +1,113 @@
+/* ===== Tema general (más creativo pero limpio) ===== */
+:root{
+  --bg1:#0b1020;
+  --bg2:#111a33;
+  --card: rgba(255,255,255,.10);
+  --card2: rgba(255,255,255,.08);
+  --border: rgba(255,255,255,.18);
+  --text: #eaf0ff;
+  --muted: rgba(234,240,255,.75);
+  --accent:#7c3aed;   /* morado */
+  --accent2:#22c55e;  /* verde */
+  --shadow: 0 18px 40px rgba(0,0,0,.35);
+}
+
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  /* Fondo con degradado + “luces” */
+  background:
+    radial-gradient(900px 450px at 15% 10%, rgba(124,58,237,.35), transparent 60%),
+    radial-gradient(900px 450px at 85% 15%, rgba(34,197,94,.25), transparent 60%),
+    radial-gradient(900px 450px at 55% 95%, rgba(59,130,246,.20), transparent 60%),
+    linear-gradient(180deg, var(--bg1), var(--bg2));
+}
+
+/* ===== Layout principal ===== */
+.pagina{
+  padding: 28px 18px;
+  max-width: 1180px;
+  margin: 0 auto;
+  animation: aparecer .25s ease;
+}
+
+.titulo{
+  font-size: 36px;
+  margin: 0 0 14px 0;
+  letter-spacing: .4px;
+  text-shadow: 0 8px 30px rgba(0,0,0,.45);
+}
+
+/* ===== Controles (buscador + filtro) ===== */
+.barra-controles{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--card), var(--card2));
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  margin-bottom: 16px;
+}
+/* Evita que un control empuje/encime al otro */
+.barra-controles > *{
+  flex: 1 1 360px;
+  min-width: 260px;
+}
+/* Para que inputs/selects se vean bien sobre fondo oscuro (sin tocar componentes) */
+.barra-controles input,
+.barra-controles select{
+  background: rgba(255,255,255,.92);
+  border: 1px solid rgba(0,0,0,.1);
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+  min-width: 280px;
+  color: #111;              
+  box-sizing: border-box;  
+}
+.barra-controles select{
+  min-width: 220px;
+}
+
+/* ===== Caja del detalle ===== */
+.detalle-box{
+  margin-top: 18px;
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--card), var(--card2));
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  animation: subir .25s ease;
+  position: relative;
+}
+
+/* Línea decorativa superior */
+.detalle-box::before{
+  content:"";
+  position:absolute;
+  left:18px;
+  right:18px;
+  top:12px;
+  height:3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  opacity:.9;
+}
+
+/* ===== Animaciones suaves ===== */
+@keyframes aparecer{
+  from{ opacity: 0; transform: translateY(6px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+@keyframes subir{
+  from{ opacity: 0; transform: translateY(10px); }
+  to{ opacity: 1; transform: translateY(0); }
+}

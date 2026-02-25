@@ -1,0 +1,50 @@
+.filtro-wrapper {
+  position: relative;
+  min-width: 230px;
+}
+
+.filtro-display {
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(30, 35, 60, 0.9);
+  border: 1px solid rgba(124, 58, 237, .4);
+  color: #eaf0ff;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all .2s ease;
+}
+
+.filtro-display:hover {
+  background: rgba(40, 45, 80, 0.95);
+}
+
+.flecha {
+  font-size: 12px;
+  opacity: .7;
+}
+
+.filtro-opciones {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 100%;
+  background: #111827;
+  border-radius: 12px;
+  border: 1px solid rgba(124, 58, 237, .4);
+  box-shadow: 0 10px 25px rgba(0,0,0,.4);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.filtro-item {
+  padding: 10px 14px;
+  color: #eaf0ff;
+  cursor: pointer;
+
+}
+
+.filtro-item:hover {
+  background: rgba(124, 58, 237, .25);
+}
